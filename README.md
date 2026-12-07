@@ -3,26 +3,19 @@
 <div align="center">
 
 <a href="https://github.com/danielxdrj">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=28&duration=3500&pause=800&color=4169E1&center=true&vCenter=true&width=700&lines=Ol%C3%A1!+Eu+sou+o+Carlos+Daniel;Desenvolvedor+Full+Stack;TypeScript+%E2%80%A2+Python+%E2%80%A2+PHP;Do+banco+de+dados+ao+deploy" alt="Olá! Eu sou o Carlos Daniel — Desenvolvedor Full Stack" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=28&duration=3500&pause=800&color=4169E1&center=true&vCenter=true&width=700&lines=Ol%C3%A1!+Eu+sou+o+Carlos+Daniel;Dev+Pleno+Full+Stack;PHP+%E2%80%A2+TypeScript+%E2%80%A2+Python;Automa%C3%A7%C3%B5es+com+n8n+e+agentes+de+IA" alt="Olá! Eu sou o Carlos Daniel — Dev Pleno Full Stack" />
 </a>
 
 </div>
 
 ## 👋 Sobre mim
 
-Sou desenvolvedor full stack no Brasil e graduando em Engenharia de Software. Construo sistemas web completos: API, interface, banco de dados e a infraestrutura em containers para colocá-los no ar.
+Desenvolvedor **Pleno** full stack, graduando em Engenharia de Software.
 
-Gosto de projetos bem documentados, com decisões de arquitetura registradas (ADRs), segurança tratada desde o início e ambiente local idêntico ao de produção.
-
-## 🚀 Projetos em destaque
-
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| [**Fichaclin**](https://github.com/danielxdrj/FichaCLin) | SaaS de prontuário odontológico multi-consultório, com isolamento de dados por consultório (Row-Level Security), matriz de conformidade legal e stack de produção em Docker. | TypeScript · React · Fastify · PostgreSQL · Caddy · Docker |
-| [**Forge**](https://github.com/danielxdrj/forge) | Copiloto de engenharia local: registra investigações de problemas de software, consulta apenas fontes autorizadas (somente leitura) e usa um LLM para ajudar no diagnóstico. | Python · FastAPI · PostgreSQL · JavaScript · nginx · Docker |
-| [**Página pessoal**](https://github.com/danielxdrj/-pagina-pessoal-carreira-desenvolvedor) | Meu primeiro portfólio, do início da carreira. | HTML · CSS |
-
-Também trabalho em projetos privados, como um sistema administrativo em Laravel e uma automação de emissão de notas fiscais em Python.
+- 💼 Atuo como dev pleno com **PHP e CakePHP** em sistemas corporativos.
+- 🤖 Crio automações com **n8n** e agentes de IA.
+- 🧩 Desenvolvo o **[Fichaclin](https://github.com/danielxdrj/FichaCLin)**, SaaS de prontuário odontológico.
+- 🛰️ Criei o **[Forge](https://github.com/danielxdrj/forge)**, orquestrador de agentes para a minha empresa.
 
 ## 🛠️ Tecnologias
 
@@ -48,7 +41,13 @@ Também trabalho em projetos privados, como um sistema administrativo em Laravel
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![CakePHP](https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge&logo=cakephp&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+**Automação e IA**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Agentes de IA](https://img.shields.io/badge/Agentes_de_IA-4169E1?style=for-the-badge&logo=robotframework&logoColor=white)
 
 **Banco de dados e infraestrutura**
 
